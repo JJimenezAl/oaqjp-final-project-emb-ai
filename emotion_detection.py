@@ -15,4 +15,4 @@ def emotion_detector(text_to_analyze):
     response = requests.post(url, json=input_json, headers=headers)
     formatted_response = json.loads(response.text)
 
-    return formatted_response["text"]
+    return formatted_response.text
